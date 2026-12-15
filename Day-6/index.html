@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Student Details</legend>
+                <p>
+                    <label for="fullname">Full Name:</label>
+                    <input type="text" id="fullname" name="fullname" required>
+                </p>
+                <p>
+                     <label for="email">Email:</label>
+                     <input type="text" id="email" name="name" required>
+                </p>   
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Details</legend>
+                <p>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="name" required>
+                </p>
+
+                <p>
+                    <label for="DOB">Date of Birth:</label>
+                    <input type="date" id="DOB" name="DOB" required="dd/mm/yyyy" start="01/01/1990" end="12/12/2026">
+                </p>
+
+                <p>
+                    <label for="gender">Gender:</label>
+                    <select id="gender" name="gender" required>Select Gender:
+                        <option value="select gender">Select Gender</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select>
+                </p>
+                  </fieldset>
+
+                <fieldset>
+                    <legend>Other Info</legend>
+                <label for="courses">Select Course:</label>
+                <select id="courses" name="courses" required>
+                    <option value="courses">Choose a course</option>
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                </select>
+                <p>
+                    <input type="checkbox" id="terms" name="text" required>
+                    <label for="terms">I agree to the Terms and Condition</label>
+                </p>
+                <p>
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="text" required placeholder="Enter your message here..." maxlength="300"></textarea>
+                </p>
+                </fieldset>
+                <br>
+             <button>Submit</button>    
+             <button>Reset</button>
+        </form>
+    </body>
+</html>
