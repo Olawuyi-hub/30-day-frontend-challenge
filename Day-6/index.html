@@ -3,6 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>form</title>
     </head>
     <body>
         <form action="#" method="post">
@@ -14,7 +15,7 @@
                 </p>
                 <p>
                      <label for="email">Email:</label>
-                     <input type="text" id="email" name="name" required>
+                     <input type="email" id="email" name="email" required>
                 </p>   
             </fieldset>
 
@@ -22,17 +23,17 @@
                 <legend>Additional Details</legend>
                 <p>
                     <label for="password">Password:</label>
-                    <input type="password" id="password" name="name" required>
+                    <input type="password" id="password" name="password" required>
                 </p>
 
                 <p>
-                    <label for="DOB">Date of Birth:</label>
-                    <input type="date" id="DOB" name="DOB" required="dd/mm/yyyy" start="01/01/1990" end="12/12/2026">
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" min="1990-01-01" max="2026-12-12" required>
                 </p>
 
                 <p>
                     <label for="gender">Gender:</label>
-                    <select id="gender" name="gender" required>Select Gender:
+                    <select id="gender" name="gender" required>
                         <option value="select gender">Select Gender</option>
                         <option value="male">Male</option>
                         <option value="female">Female</option>
@@ -43,25 +44,28 @@
 
                 <fieldset>
                     <legend>Other Info</legend>
-                <label for="courses">Select Course:</label>
-                <select id="courses" name="courses" required>
-                    <option value="courses">Choose a course</option>
-                    <option value="HTML">HTML</option>
-                    <option value="CSS">CSS</option>
-                    <option value="JavaScript">JavaScript</option>
-                </select>
+                    
+                <input type="radio" id="html" name="subject" value="HTML" required>
+                <label for="html">HTML</label>
+                 
+                <input type="radio" id="css" name="subject" value="CSS" required>
+                <label for="css">CSS</label>
+
+                <input type="radio" id="javascript" name="subject" value="JavaScript" required>
+                <label for="javascript">JavaScript</label>
+                
                 <p>
-                    <input type="checkbox" id="terms" name="text" required>
+                    <input type="checkbox" id="terms" name="terms">
                     <label for="terms">I agree to the Terms and Condition</label>
                 </p>
                 <p>
                     <label for="message">Message:</label>
-                    <textarea id="message" name="text" required placeholder="Enter your message here..." maxlength="300"></textarea>
+                    <textarea id="message" name="message" placeholder="Enter your message here..." maxlength="300"></textarea>
                 </p>
                 </fieldset>
                 <br>
-             <button>Submit</button>    
-             <button>Reset</button>
+             <button type="submit">Submit</button>    
+             <button type="reset">Reset</button>
         </form>
     </body>
 </html>
