@@ -1,0 +1,27 @@
+body {
+    color: blue;
+    font-family: arial;
+    border: 2px solid black;
+}
+.heading {
+    color: green;
+}
+#title {
+    color: red;
+}
+h1 {
+    color: blue;
+}
+.main-header {
+    background-color: blue;
+}
+.main-header {
+    background-color: green;
+}
+
+
+selector                specificity
+h1                       0,0,0,1
+.heading                 0,0,1,0
+ #title                  0,1,0,0
+ Inline style            1,0,0,0      
