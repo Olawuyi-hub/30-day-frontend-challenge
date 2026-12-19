@@ -1,9 +1,11 @@
 body {
-    background-color: #f4f7fb
+    font-family:Roboto, sans-serif;
+    background-color: #f4f7fb;
 }
 
 h1, h2, h3 {
-    color: #0b2a6b
+    color: #0b2a6b;
+    font-family: 'Poppins', sans-serif;
 }
 
 .card {
@@ -16,4 +18,48 @@ h1, h2, h3 {
 
 nav a {
     text-decoration: none;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    line-height: 1.6;
+}
+
+.hero {
+    background-image: url("../cv-images/my-picture.jpg");
+    background-size: cover;
+    background-position: center;
+    color: black;
+    padding: 100px;
+}
+
+#intro {
+    line-height: 1.6;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    color: white;
+}
+
+.description {
+    color: white;
+}
+
+p {
+    font-size: 1rem;
+}
+
+.back-to-top {
+    text-decoration: none;
+    color: rgb(154, 74, 154);
+    font-weight: small;
+}
+
+.footer {
+    background-color: rgb(50, 34, 34);
+    color: white;
+    padding: 20px;
 }
