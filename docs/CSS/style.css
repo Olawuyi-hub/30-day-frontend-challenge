@@ -20,8 +20,19 @@ h1, h2, h3 {
     text-transform: uppercase;
 }
 
+.nav-bar {
+    width: 100%;
+    padding: 20px;
+    
+    position: sticky;
+    top: 0;
+    background-color: #0b2a6b;
+}
+
 nav a {
     text-decoration: none;
+    color: white;
+    padding: 10px;
 }
 
 h1 {
@@ -32,7 +43,7 @@ h1 {
 }
 
 .hero {
-    background-image: url("../cv-images/thumbnail-2.jpg");
+    background-image: url("../cv-images/my-picture.jpg");
     background-size: cover;
     background-position: center;
     color: black;
@@ -58,8 +69,14 @@ p {
 
 .back-to-top {
     text-decoration: none;
-    color: rgb(154, 74, 154);
     font-weight: small;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    color: white;
+    background-color: #0b2a6b;
+    border-radius: 5px;
+    padding: 10px 15px;
 }
 
 .footer {
