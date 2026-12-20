@@ -3,6 +3,10 @@ body {
     background-color: whitesmoke;
 }
 
+* {
+    box-sizing: border-box;
+}
+
 h1, h2, h3 {
     font-family: 'Poppins', sans-serif;
     color: #0b2a6b;
