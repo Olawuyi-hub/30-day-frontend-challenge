@@ -35,6 +35,26 @@ nav a {
     padding: 10px;
 }
 
+.navbar {
+    width: 100%;
+    padding: 20px;
+    
+    position: sticky;
+    top: 0;
+    background-color: #0b2a6b;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+
+.edu {
+    font-family:Roboto, sans-serif;
+    color: #0b2a6b !important;
+}
+
 h1 {
     font-size: 2rem;
     font-weight: bold;
