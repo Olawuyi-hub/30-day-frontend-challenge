@@ -18,8 +18,25 @@ body {
 .flex-container {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     row-gap: 20px;
     column-gap: 40px;
+}
+.box1 {
+    display: flex;
+    background-color: blue;
+}
+.box2 {
+    display: flex;
+    background-color: green;
+}
+.box3 {
+    display: flex;
+    background-color: brown;
+}
+.box4 {
+    display: flex;
+    background-color: aqua;
 }
 
 .div-container {
