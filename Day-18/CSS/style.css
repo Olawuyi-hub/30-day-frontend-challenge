@@ -1,0 +1,159 @@
+:root {
+    --primary-color: #0b2a6b;
+    --secondary-color: #ff6600;
+}
+
+body {
+    font-family:Roboto, sans-serif;
+    background-color: #f4f7fb;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    color: var(--primary-color);
+    font-family: 'Poppins', sans-serif;
+}
+
+.card {
+    background-color: white;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.card:hover {
+    transform: translateY(-4px);
+}
+
+#main-title {
+    text-transform: uppercase;
+}
+
+.nav-bar {
+    width: 100%;
+    padding: 20px;
+    
+    position: sticky;
+    top: 0;
+    background-color: var(--primary-color);
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+
+    transition: background-color 0.3s ease;
+}
+
+a:hover {
+    color: #ff6600;
+}
+a:focus-visible {
+    outline: 3px solid orange;
+}
+
+.navbar {
+    width: 100%;
+    padding: 20px;
+    
+    position: sticky;
+    top: 0;
+    background-color: var(--primary-color);
+}
+
+a:active {
+    background-color: #e6b800;
+}
+
+.edu {
+    font-family:Roboto, sans-serif;
+    color: var(--primary-color)
+}
+
+.contact {
+    font-family:Roboto, sans-serif;
+    color: var(--primary-color)
+}
+
+.contact-background {
+    width: 100%;
+    padding: 20px;
+    
+    position: sticky;
+    top: 0;
+    background-color: var(--primary-color);
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    line-height: 1.6;
+}
+
+.hero {
+    background-image: url("../cv-images/my-picture.jpg");
+    background-size: cover;
+    background-position: center;
+    color: black;
+    padding: 100px;
+}
+
+#intro {
+    line-height: 1.6;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    color: white;
+}
+
+.description {
+    color: white;
+}
+
+p {
+    font-size: 1rem;
+}
+
+.back-to-top {
+    text-decoration: none;
+    font-weight: small;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    color: white;
+    background-color: #0b2a6b;
+    border-radius: 5px;
+    padding: 10px 15px;
+}
+
+.footer {
+    background-color: rgb(50, 34, 34);
+    color: white;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    #main-title {
+        font-size: 22px;
+        white-space: nowrap;
+    }
+    .hero {
+        padding: 48px 16px;
+        text-align: center;
+    }
+    .hero h1 {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+    .hero h2 {
+        font-size: 20px;
+    }
+    .hero p {
+        font-size: 15px;
+        max-width: 100%;
+    }
+}
