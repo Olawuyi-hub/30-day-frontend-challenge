@@ -64,26 +64,6 @@ a:active {
     background-color: var(--primary-color);
 }
 
-.contact-header {
-    width: 100%;
-    padding: 20px;
-    position: sticky;
-    top: 0;
-    background-color: var(--primary-color);
-}
-
-.contact {
-    font-family:Roboto, sans-serif;
-    color: var(--primary-color)
-}
-
-h1 {
-    font-size: 2rem;
-    font-weight: bold;
-    color: white;
-    line-height: 1.6;
-}
-
 .hero {
     background-image: url("../cv-images/my-picture.jpg");
     background-size: cover;
@@ -109,17 +89,24 @@ p {
     font-size: 1rem;
 }
 
-.back-to-top {
-    text-decoration: none;
-    font-weight: small;
-    font-size: 16px;
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    color: white;
+.contact-header {
+    width: 100%;
+    padding: 20px;
+    position: sticky;
+    top: 0;
     background-color: var(--primary-color);
-    border-radius: 5px;
-    padding: 10px 15px;
+}
+
+.contact {
+    font-family:Roboto, sans-serif;
+    color: var(--primary-color)
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    line-height: 1.6;
 }
 
 .footer {
@@ -133,6 +120,20 @@ footer p {
     margin: 10px 0 0;
     color: #dbe4f5;
 }
+
+.back-to-top {
+    text-decoration: none;
+    font-weight: small;
+    font-size: 16px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    color: white;
+    background-color: var(--primary-color);
+    border-radius: 5px;
+    padding: 10px 15px;
+}
+
 .table-container {
     width: 100%;
     overflow-x: auto;
@@ -144,7 +145,7 @@ footer p {
     background-color: white;
     border-radius: 8px;
     overflow: hidden;
-    min-width: 600px;
+    min-width: 375px;
 }
 
 .education-table th {
@@ -231,5 +232,11 @@ footer p {
       font-size: 14px;
       padding: 5px 10px;
       color: white;
+    }
+}
+@media (max-width: 600px) {
+    .edu-top {
+        padding: 5px 10px;
+        font-size: 14px;
     }
 }
